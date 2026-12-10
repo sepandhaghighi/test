@@ -1,0 +1,21 @@
+[reviewer]
+mention = "@ai-reviewer review"
+allowed_users = []
+post_pr_comment = true
+review_event = "COMMENT"
+max_diff_chars = 60000
+ignore_patterns = ["*.lock", "package-lock.json", "pnpm-lock.yaml", "dist/**", "build/**"]
+
+[ai]
+provider = "gemini"
+model = "gemini-2.5-flash"
+temperature = 0.1
+max_tokens = 2048
+api_key_env = "AI_API_KEY"
+base_url = ""
+
+[prompt]
+system = """
+You are a senior engineer reviewing a pull request on an open-source project.
+Highlight bugs, security issues, edge cases, breaking changes, and missing tests concisely.
+"""
