@@ -4,6 +4,11 @@ on:
   issue_comment:
     types: [created]
 
+permissions:
+  contents: read
+  issues: read
+  pull-requests: read
+
 jobs:
   call-reviewer:
     if: github.event.issue.pull_request != null
