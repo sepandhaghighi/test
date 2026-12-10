@@ -7,7 +7,7 @@ on:
 jobs:
   call-reviewer:
     if: github.event.issue.pull_request != null
-    uses: your-org/ai-pr-reviewer/.github/workflows/review.yml@main
+    uses: sepandhaghighi/ai-pr-reviewer/.github/workflows/review.yml@main
     with:
       config_path: .ai-reviewer.toml
     secrets:
