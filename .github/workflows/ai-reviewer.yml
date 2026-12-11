@@ -6,15 +6,21 @@ on:
 
 permissions:
   contents: read
-  issues: read
-  pull-requests: read
+  issues: write
+  pull-requests: write
 
 jobs:
   call-reviewer:
     if: github.event.issue.pull_request != null
-    uses: sepandhaghighi/ai-pr-reviewer@main
-    with:
-      config_path: .ai-reviewer.toml
-    secrets:
-      bot_github_token: ${{ secrets.BOT_GITHUB_TOKEN }}
-      ai_api_key: ${{ secrets.AI_API_KEY }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run AI PR Reviewer
+        uses: sepandhaghighi/ai-pr-reviewer@v1.1
+        with:
+          bot_github_token: ${{ secrets.BOT_GITHUB_TOKEN }}
+          ai_api_key: ${{ secrets.AI_API_KEY }}
+          config_path: .ai-reviewer.toml
