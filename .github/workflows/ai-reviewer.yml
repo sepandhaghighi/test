@@ -12,7 +12,7 @@ permissions:
 jobs:
   call-reviewer:
     if: github.event.issue.pull_request != null
-    uses: sepandhaghighi/ai-pr-reviewer/.github/workflows/review.yml@main
+    uses: sepandhaghighi/ai-pr-reviewer@main
     with:
       config_path: .ai-reviewer.toml
     secrets:
