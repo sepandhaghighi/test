@@ -1,6 +1,6 @@
 [reviewer]
 mention = "@sepand-learn review"
-allowed_users = []
+allowed_users = ["sepandhaghighi"]
 post_pr_comment = true
 review_event = "COMMENT"
 max_diff_chars = 60000
