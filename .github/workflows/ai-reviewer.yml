@@ -23,4 +23,3 @@ jobs:
         with:
           bot_github_token: ${{ secrets.BOT_GITHUB_TOKEN }}
           ai_api_key: ${{ secrets.AI_API_KEY }}
-          config_path: .ai-reviewer.toml
