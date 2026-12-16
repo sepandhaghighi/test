@@ -22,7 +22,7 @@ jobs:
           persist-credentials: false
 
       - name: Run AI PR Reviewer
-        uses: openscilab/pr-reviewer@dev
+        uses: openscilab/pr-reviewer@rejected-reaction
         with:
           bot_github_token: ${{ secrets.BOT_GITHUB_TOKEN }}
           ai_api_key: ${{ secrets.AI_API_KEY }}
